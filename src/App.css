@@ -1,0 +1,31 @@
+/* Hero.module.css */
+.blueImageFilter {
+  filter: hue-rotate(180deg) saturate(1.5) brightness(1.1);
+  transition: filter 0.3s ease;
+}
+
+.blueImageFilter:hover {
+  filter: hue-rotate(190deg) saturate(1.6) brightness(1.15);
+}
+
+/* Stronger blue effect */
+.strongBlueFilter {
+  filter: hue-rotate(200deg) saturate(1.8) brightness(1.2) contrast(1.1);
+}
+
+/* Blue tint overlay */
+.blueTintOverlay {
+  position: relative;
+}
+
+.blueTintOverlay::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(59, 130, 246, 0.25);
+  mix-blend-mode: color;
+  pointer-events: none;
+}
